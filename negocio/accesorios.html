@@ -6,123 +6,148 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Autolavado</title>
     <link rel="stylesheet" href="estilos.css">
-    
 </head>
 
-   
-<nav class="menu">
-    <a href="registro.html">Registro</a>
-    <a href="servicios.html">Servicios</a>
-    <a href="horarios.html">Horarios</a>
-    <a href="precios.html">Precios</a>
-    <a href="index.html">Inicio</a>
-</nav>
-
 <body>
-<mani>
-<section class="promocion" aria-labelledby="titulo-cotizador">
-<h2 id="titulo-cotizador">Cotiza tu compra</h2>
-<label for="producto">Producto</label>
-<select id="producto">
-<option value="">Selecciona un producto</option>
-<option value="38.00">pino colgante clasico $38.00</option>
-<option value="60.00">Toalla de microfibra 380 GSM, bolsa individual $60.00</option>
-<option value="90.00">Gel abrillantador para llanta $90.00</option>
-<option value="100.00">Protector/Almorol para tablero $100.00</option>
-<option value="230.00">Funda para volante universal $230.00</option>
-<option value="230.00">Desengrasante para motor $230.00</option>
-</select>
-<label for="cantidad">Cantidad</label>
+    <nav class="menu">
+        <a href="registro.html">Registro</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="horarios.html">Horarios</a>
+        <a href="precios.html">Precios</a>
+        <a href="index.html">Inicio</a>
+    </nav>
 
-<input id="cantidad" type="number" min="1" max="20" step="1">
-<button id="boton-promocion" type="button">Ver promoción</button>
-<button id="calcular" type="button">Calcular</button>
-<button id="limpiar" type="button">Limpiar</button>
-<p id="mensaje-promocion" aria-live="polite"></p>
-<p id="resultado" aria-live="polite"></p>
-</section>
-<h1>Accesorios</h1>
-<div class="contenedor-productos">
-    <div class="producto">
-        <img src="file:///home/cbtis94/Descargas/A_1.webp"
-            alt="Descripción del primer producto">
-        <h3>Aromatizante little tress</h3>
-        <p>pino colgante clasico</p>
-        <p class="precio">$38.00</p>
-        <p>Precio: $38</p>
-<label for="cantidad-1">Cantidad:</label>
-<input type="number" id="cantidad-1" min="0" step="1" value="0">
-<p>Subtotal: $<span id="subtotal-1">0.00</span></p>
-    </div>
-    <div class="producto">
-        <img src="file:///home/cbtis94/Descargas/A_2.webp"
-            alt="Descripción del segundo producto">
-        <h3>Microfibra</h3>
-        <p>Toalla de microfibra 380 GSM, bolsa individual</p>
-        <p class="precio">$60.00</p>
-        <p>Precio: $60</p>
-<label for="cantidad-2">Cantidad:</label>
-<input type="number" id="cantidad-2" min="0" step="1" value="0">
-<p>Subtotal: $<span id="subtotal-2">0.00</span></p>
-    </div>
-    <div class="producto">
-        <img src="file:///home/cbtis94/Descargas/A_3.webp"
-            alt="Descripción del tercer producto">
-        <h3>Gel abrillantador para llanta</h3>
-        <p>Bote atomizador 500ml</p>
-        <p class="precio">$90.00</p>
-        <p>Precio: $90</p>
-<label for="cantidad-3">Cantidad:</label>
-<input type="number" id="cantidad-3" min="0" step="1" value="0">
-<p>Subtotal: $<span id="subtotal-3">0.00</span></p>
-    </div>
-    <div class="producto">
-        <img src="file:///home/cbtis94/Descargas/A_4.webp"
-            alt="Descripción del tercer producto">
-        <h3>Protector/Almorol para tablero</h3>
-        <p>Botella 500ml tipo spray</p>
-        <p class="precio">$100.00</p>
-        <p>Precio: $100</p>
-<label for="cantidad-4">Cantidad:</label>
-<input type="number" id="cantidad-4" min="0" step="1" value="0">
-<p>Subtotal: $<span id="subtotal-4">0.00</span></p>
-    </div>
-    <div class="producto">
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHf_5gEDAbG7dc7wLeaLneiI6NCS_vClwXLQbqRy624Q&s=10"
-            alt="Descripción del tercer producto">
-        <h3>Funda para volante universal</h3>
-        <p>Funda para volante universal</p>
-        <p class="precio">$230.00</p>
-        <p>Precio: $230</p>
-<label for="cantidad-5">Cantidad:</label>
-<input type="number" id="cantidad-5" min="0" step="1" value="0">
-<p>Subtotal: $<span id="subtotal-5">0.00</span></p>
-    </div>
-    <div class="producto">
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYzpxc9pJ_rOB94cCKJv8BmECURXBQAQrrfKbKRwA4cA&s=10" alt="Nombre del producto">
-<h2>Desengrasante para motor</h2>
-<p>garrafa de 5 litros</p>
-<p class="precio">$250.00</p>
-<p>Precio: $250</p>
-<label for="cantidad-6">Cantidad:</label>
-<input type="number" id="cantidad-6" min="0" step="1" value="0">
-<p>Subtotal: $<span id="subtotal-6">0.00</span></p>
-    </div>
-</div>
-</section>
-<section class="resumen-compra">
-<h2>Resumen de mi compra</h2>
-<button type="button" id="calcular-compra">Calcular compra</button>
-<button type="button" id="vaciar-pedido">Vaciar pedido</button>
-<p>Importe: $<span id="importe-compra">0.00</span></p>
-<p>Descuento: $<span id="descuento-compra">0.00</span></p>
-<p>Total a pagar: $<span id="total-compra">0.00</span></p>
-</section>
-<footer>
-    <p>Car Wash_FF - 2026</p>
-</footer>
-</mani>
-<script src="script.js"></script>
+    <main>
+        <section class="promocion" aria-labelledby="titulo-cotizador">
+            <h2 id="titulo-cotizador">Cotiza tu compra</h2>
+            <label for="producto">Producto</label>
+            <select id="producto">
+                <option value="">Selecciona un producto</option>
+                <option value="38.00">Pino colgante clásico $38.00</option>
+                <option value="60.00">Toalla de microfibra 380 GSM, bolsa individual $60.00</option>
+                <option value="90.00">Gel abrillantador para llanta $90.00</option>
+                <option value="100.00">Protector/Armorol para tablero $100.00</option>
+                <option value="230.00">Funda para volante universal $230.00</option>
+                <option value="250.00">Desengrasante para motor $250.00</option>
+            </select>
+
+            <label for="cantidad">Cantidad</label>
+            <input id="cantidad" type="number" min="1" max="20" step="1">
+
+            <button id="boton-promocion" type="button">Ver promoción</button>
+            <button id="calcular" type="button">Calcular</button>
+            <button id="limpiar" type="button">Limpiar</button>
+
+            <p id="mensaje-promocion" aria-live="polite"></p>
+            <p id="resultado" aria-live="polite"></p>
+        </section>
+
+        <section aria-labelledby="titulo-accesorios">
+            <h1 id="titulo-accesorios">Accesorios</h1>
+            <div class="contenedor-productos">
+                <div class="producto">
+                    <img src="file:///home/cbtis94/Descargas/A_1.webp" alt="Aromatizante Little Trees">
+                    <h3>Aromatizante Little Trees</h3>
+                    <p>Pino colgante clásico</p>
+                    <p class="precio">$38.00</p>
+                    <p>Precio: $38</p>
+                    <label for="cantidad-1">Cantidad:</label>
+                    <input type="number" id="cantidad-1" min="0" step="1" value="0" data-cantidad-pedido data-nombre-producto="Aromatizante Little Trees">
+                    <p>Subtotal: $<span id="subtotal-1">0.00</span></p>
+                </div>
+
+                <div class="producto">
+                    <img src="file:///home/cbtis94/Descargas/A_2.webp" alt="Toalla de microfibra">
+                    <h3>Microfibra</h3>
+                    <p>Toalla de microfibra 380 GSM, bolsa individual</p>
+                    <p class="precio">$60.00</p>
+                    <p>Precio: $60</p>
+                    <label for="cantidad-2">Cantidad:</label>
+                    <input type="number" id="cantidad-2" min="0" step="1" value="0" data-cantidad-pedido data-nombre-producto="Microfibra">
+                    <p>Subtotal: $<span id="subtotal-2">0.00</span></p>
+                </div>
+
+                <div class="producto">
+                    <img src="file:///home/cbtis94/Descargas/A_3.webp" alt="Gel abrillantador para llanta">
+                    <h3>Gel abrillantador para llanta</h3>
+                    <p>Bote atomizador 500ml</p>
+                    <p class="precio">$90.00</p>
+                    <p>Precio: $90</p>
+                    <label for="cantidad-3">Cantidad:</label>
+                    <input type="number" id="cantidad-3" min="0" step="1" value="0" data-cantidad-pedido data-nombre-producto="Gel abrillantador para llanta">
+                    <p>Subtotal: $<span id="subtotal-3">0.00</span></p>
+                </div>
+
+                <div class="producto">
+                    <img src="file:///home/cbtis94/Descargas/A_4.webp" alt="Protector/Armorol para tablero">
+                    <h3>Protector/Armorol para tablero</h3>
+                    <p>Botella 500ml tipo spray</p>
+                    <p class="precio">$100.00</p>
+                    <p>Precio: $100</p>
+                    <label for="cantidad-4">Cantidad:</label>
+                    <input type="number" id="cantidad-4" min="0" step="1" value="0" data-cantidad-pedido data-nombre-producto="Protector/Armorol para tablero">
+                    <p>Subtotal: $<span id="subtotal-4">0.00</span></p>
+                </div>
+
+                <div class="producto">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHf_5gEDAbG7dc7wLeaLneiI6NCS_vClwXLQbqRy624Q&s=10" alt="Funda para volante universal">
+                    <h3>Funda para volante universal</h3>
+                    <p>Funda para volante universal</p>
+                    <p class="precio">$230.00</p>
+                    <p>Precio: $230</p>
+                    <label for="cantidad-5">Cantidad:</label>
+                    <input type="number" id="cantidad-5" min="0" step="1" value="0" data-cantidad-pedido data-nombre-producto="Funda para volante universal">
+                    <p>Subtotal: $<span id="subtotal-5">0.00</span></p>
+                </div>
+
+                <div class="producto">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYzpxc9pJ_rOB94cCKJv8BmECURXBQAQrrfKbKRwA4cA&s=10" alt="Desengrasante para motor">
+                    <h3>Desengrasante para motor</h3>
+                    <p>Garrafa de 5 litros</p>
+                    <p class="precio">$250.00</p>
+                    <p>Precio: $250</p>
+                    <label for="cantidad-6">Cantidad:</label>
+                    <input type="number" id="cantidad-6" min="0" step="1" value="0" data-cantidad-pedido data-nombre-producto="Desengrasante para motor">
+                    <p>Subtotal: $<span id="subtotal-6">0.00</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="resumen-compra" aria-labelledby="titulo-resumen">
+            <h2 id="titulo-resumen">Resumen de mi compra</h2>
+            <button type="button" id="calcular-compra">Calcular compra</button>
+            <button type="button" id="vaciar-pedido">Vaciar pedido</button>
+            <p>Importe: $<span id="importe-compra">0.00</span></p>
+            <p>Descuento: $<span id="descuento-compra">0.00</span></p>
+            <p>Total a pagar: $<span id="total-final">0.00</span></p>
+        </section>
+
+        <section class="confirmacion-pedido" aria-labelledby="titulo-confirmacion">
+            <h2 id="titulo-confirmacion">Confirma tu pedido</h2>
+            <form id="form-confirmar">
+                <label for="cliente-pedido">Nombre del cliente</label>
+                <input id="cliente-pedido" type="text" required maxlength="60">
+
+                <label for="horario-pedido">Horario de recolección</label>
+                <select id="horario-pedido" required>
+                    <option value="">Elige un horario</option>
+                    <option value="10:00">10:00</option>
+                    <option value="12:00">12:00</option>
+                    <option value="16:00">16:00</option>
+                </select>
+
+                <button type="submit">Confirmar pedido</button>
+            </form>
+            <div id="mensaje-pedido" role="status"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Car Wash_FF - 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
+
