@@ -152,54 +152,24 @@ function mostrarMensajePedido(texto, estado) {
 
 if (formularioPedido) {
     formularioPedido.addEventListener("submit", function (evento) {
-        evento.preventDefault();
-
         const cliente = document.getElementById("cliente-pedido");
-        const nombre = cliente.value.trim();
-        const horario = document.getElementById("horario-pedido").value;
-        const campos = Array.from(document.querySelectorAll("[data-cantidad-pedido]"));
+        const campos = Array.from(
+            formularioPedido.elements
+        ).filter(campo => campo.hasAttribute("data-cantidad-pedido"));
 
-        if (!nombre) {
+        if (!cliente.value.trim()) {
+            evento.preventDefault();
             mostrarMensajePedido("Escribe tu nombre.", "pedido-error");
             cliente.focus();
             return;
         }
 
-        const invalido = campos.find(campo => !campo.validity.valid);
-        if (invalido) {
-            mostrarMensajePedido("Revisa las cantidades.", "pedido-error");
-            invalido.focus();
-            return;
-        }
-
-        const elegidos = campos.filter(campo => Number(campo.value) > 0);
-        if (elegidos.length === 0) {
+        if (!campos.some(campo => Number(campo.value) > 0)) {
+            evento.preventDefault();
             mostrarMensajePedido("Agrega al menos un producto.", "pedido-error");
             return;
         }
 
-        mostrarConfirmacionPedido(nombre, horario, elegidos);
+        mostrarMensajePedido("", "");
     });
-}
-
-function mostrarConfirmacionPedido(nombre, horario, elegidos) {
-    actualizarResumenCompra();
-    const total = document.getElementById("total-final").textContent.trim();
-
-    mostrarMensajePedido(
-        nombre + ", tu pedido se confirmó. Recolección a las " + horario + ".",
-        "pedido-exito"
-    );
-
-    const lista = document.createElement("ul");
-    for (const campo of elegidos) {
-        const renglon = document.createElement("li");
-        renglon.textContent = campo.value + " x " + campo.dataset.nombreProducto;
-        lista.append(renglon);
-    }
-
-    const importe = document.createElement("strong");
-    importe.textContent = "Total a pagar: $" + total;
-
-    mensajePedido.append(lista, importe);
 }
