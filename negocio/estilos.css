@@ -135,7 +135,7 @@ img {
   height: auto;
 }
 
-/* FORMULARIO (registro.html) */
+/* FORMULARIOS */
 form {
   background-color: #f7fbff;
   border: 1px solid #c9e1f5;
@@ -226,8 +226,9 @@ button:hover {
   font-size: 1.05rem;
 }
 
-/* RESUMEN DE COMPRA */
-.resumen-compra {
+/* RESUMEN DE COMPRA Y CONFIRMACIÓN DE PEDIDO */
+.resumen-compra,
+.confirmacion-pedido {
   background-color: #f7fbff;
   border: 2px solid #9ecaf0;
   border-radius: 10px;
@@ -236,6 +237,28 @@ button:hover {
   width: 100%;
   margin: 20px auto 0;
   box-shadow: 0 4px 12px rgba(110, 160, 210, 0.1);
+}
+
+#mensaje-pedido:not(:empty) {
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 8px;
+}
+
+.pedido-exito {
+  background: #e6f5ed;
+  color: #164a2e;
+  border: 1px solid #8fd1ae;
+}
+
+.pedido-error {
+  background: #fff0eb;
+  color: #7a1f16;
+  border: 1px solid #f2a999;
+}
+
+#mensaje-pedido ul {
+  margin: 8px 0 10px 20px;
 }
 
 /* TABLA */
@@ -278,19 +301,19 @@ footer {
 @media (max-width: 900px) {
   nav,
   .menu {
-      padding: 10px 14px;
-      gap: 6px;
+    padding: 10px 14px;
+    gap: 6px;
   }
 
   nav a,
   .menu a {
-      padding: 6px 9px;
-      font-size: 0.85rem;
+    padding: 6px 9px;
+    font-size: 0.85rem;
   }
 
   .contenedor-productos {
-      grid-template-columns: repeat(2, 1fr);
-      gap: 16px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
   }
 }
 
@@ -298,33 +321,38 @@ footer {
 @media (max-width: 600px) {
   nav,
   .menu {
-      flex-direction: column;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      padding: 12px;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
   }
 
   nav a,
   .menu a {
-      width: 90%;
-      max-width: 300px;
-      text-align: center;
-      white-space: normal;
+    width: 90%;
+    max-width: 300px;
+    text-align: center;
+    white-space: normal;
   }
 
   .contenedor-productos {
-      grid-template-columns: 1fr;
-      gap: 15px;
+    grid-template-columns: 1fr;
+    gap: 15px;
   }
 
   .producto {
-      width: 100%;
-      max-width: 350px;
-      margin: 0 auto;
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+  }
+
+  .resumen-compra,
+  .confirmacion-pedido {
+    padding: 14px;
   }
 
   h1 {
-      font-size: 1.6rem;
+    font-size: 1.6rem;
   }
 }
